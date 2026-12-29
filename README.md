@@ -1,5 +1,7 @@
 # AI sleep theory, and 12 Claude Code tips
 
+**Start here after the lesson:** [check your own project against the 12 tips](REPORT.md) and record what you really use.
+
 An 18-minute lesson in one web page, in two separate parts: a short opener on the "Big Sleep Theory" of AI, then Boris Cherny's 12 tips for Claude Code.
 
 **Open it:** https://sungjinchoi1128.github.io/ai-sleep-and-claude-code-lesson/
